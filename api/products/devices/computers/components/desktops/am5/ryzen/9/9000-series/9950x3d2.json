@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "source_url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+    "manufacturer": "Advanced Micro Devices, Inc. (AMD)",
+    "retrieved_date": "2026-12-15",
+    "measurement_system": "metric",
+    "temperature_unit": "celsius"
+  },
+  "general_specifications": {
+    "name": "AMD Ryzen 9 9950X3D2 Dual Edition",
+    "family": "Ryzen",
+    "series": "Ryzen 9000 Series",
+    "form_factors": [
+      "Desktops",
+      "Boxed Processor"
+    ],
+    "market_segment": "Enthusiast Desktop",
+    "regional_availability": "Global",
+    "former_codename": "Granite Ridge AM5",
+    "processor_architecture": "Zen 5",
+    "cpu_cores": 16,
+    "multithreading_smt": true,
+    "threads": 32,
+    "max_boost_clock_ghz": 5.6,
+    "base_clock_ghz": 4.3,
+    "l1_cache_kb": 1280,
+    "l2_cache_mb": 16,
+    "l3_cache_mb": 192,
+    "default_tdp_watts": 200,
+    "processor_technology_cpu_cores": {
+      "foundry": "TSMC",
+      "node_nm": 4,
+      "transistor_type": "FinFET",
+      "label": "TSMC 4nm FinFET"
+    },
+    "processor_technology_io_die": {
+      "foundry": "TSMC",
+      "node_nm": 6,
+      "transistor_type": "FinFET",
+      "label": "TSMC 6nm FinFET"
+    },
+    "package_die_count": 3,
+    "unlocked_for_overclocking": true,
+    "amd_expo_memory_overclocking_technology": true,
+    "precision_boost_overdrive": true,
+    "curve_optimizer_voltage_offsets": true,
+    "amd_ryzen_master_support": true,
+    "cpu_socket": "AM5",
+    "supporting_chipsets": [
+      "A620",
+      "X670E",
+      "X670",
+      "B650E",
+      "B650",
+      "X870E",
+      "X870",
+      "B840",
+      "B850"
+    ],
+    "cpu_boost_technology": "Precision Boost 2",
+    "instruction_set": "x86-64",
+    "supported_extensions": [
+      "AES",
+      "AVX512",
+      "AVX2",
+      "AVX",
+      "FMA3",
+      "MMX-plus",
+      "SSE2",
+      "SSE4.2",
+      "SSE4A",
+      "SSE4.1",
+      "SSE3",
+      "SSSE3",
+      "SSE",
+      "x86-64"
+    ],
+    "thermal_solution_pib_included": false,
+    "recommended_cooler": "Liquid cooler recommended for optimal performance",
+    "max_operating_temp_celsius": 95,
+    "launch_date": "2026-04-22",
+    "os_support": [
+      "Windows 11 - 64-Bit Edition",
+      "Windows 10 - 64-Bit Edition",
+      "RHEL x86 64-Bit",
+      "Ubuntu x86 64-Bit"
+    ]
+  },
+  "connectivity": {
+    "native_usb_3_2_gen_2_10gbps_ports": 4,
+    "native_usb_2_0_480mbps_ports": 1,
+    "pcie_version": "5.0",
+    "native_pcie_lanes": {
+      "total": 28,
+      "usable": 24
+    },
+    "nvme_support": [
+      "Boot",
+      "RAID0",
+      "RAID1",
+      "RAID5",
+      "RAID10"
+    ],
+    "system_memory_type": "DDR5",
+    "memory_channels": 2,
+    "max_memory_gb": 256,
+    "system_memory_subtype": "UDIMM",
+    "max_memory_speed": {
+      "2x1R": {
+        "standard": "DDR5-5600",
+        "speed_mts": 5600
+      },
+      "2x2R": {
+        "standard": "DDR5-5600",
+        "speed_mts": 5600
+      },
+      "4x1R": {
+        "standard": "DDR5-3600",
+        "speed_mts": 3600
+      },
+      "4x2R": {
+        "standard": "DDR5-3600",
+        "speed_mts": 3600
+      }
+    },
+    "ecc_support": {
+      "supported": true,
+      "requires_motherboard_support": true
+    }
+  },
+  "graphics_capabilities": {
+    "graphics_model": "AMD Radeon Graphics",
+    "graphics_core_count": 2,
+    "graphics_frequency_mhz": 2200,
+    "usb_type_c_displayport_alt_mode": true
+  },
+  "product_ids": {
+    "boxed": "100-100001978WOF",
+    "tray": "100-000001978"
+  },
+  "security": {
+    "amd_secure_processor": true,
+    "amd_platform_secure_boot": true,
+    "windows_secure_boot": true,
+    "uefi_secure_boot": true,
+    "windows_device_guard": true,
+    "supervisor_mode_execution_prevention_smep": true,
+    "guest_mode_execution_trap_gmet": true,
+    "virtualization_based_security_vbs": true,
+    "windows_secured_core_pc": true,
+    "firmware_tpm": true,
+    "amd_v_svm": true,
+    "amd_avic_interrupt_virtualization": true,
+    "amd_vi_iommu_virtualization": true,
+    "second_level_address_translation_slat": true,
+    "advanced_encryption_standard_new_instructions_aes_ni": true,
+    "amd_enhanced_virus_protection_nx_bit": true,
+    "amd_shadow_stack": true
+  }
+}
